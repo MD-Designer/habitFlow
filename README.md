@@ -32,7 +32,7 @@ HabitFlow helps users build better habits, track their daily progress, and stay 
 Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/HabitFlow.git
+git clone https://github.com/ghorbanimilad/HabitFlow.git
 ```
 
 Navigate to the project directory:
