@@ -1,16 +1,77 @@
-# React + Vite
+# HabitFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and intuitive habit tracking application built with React.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+HabitFlow helps users build better habits, track their daily progress, and stay consistent with their personal goals.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Create and manage habits
+- Track daily progress
+- View habit completion status
+- Clean and responsive user interface
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- Vite
+- CSS
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ghorbanimilad/HabitFlow.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd HabitFlow
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Project Structure
+
+```text
+HabitFlow/
+├── public/
+├── src/
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── index.html
+└── vite.config.js
+```
+
+## Future Improvements
+
+- Add user authentication
+- Add habit statistics and analytics
+- Add progress visualization
+
+## License
+
+This project is open source and available under the MIT License.
